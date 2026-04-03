@@ -1,0 +1,10 @@
+bin/
+dist/
+*.exe
+*.test
+*.out
+coverage.out
+
+# Agent & config files (not part of repo)
+AGENTS.md
+QWEN.md
